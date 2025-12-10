@@ -1,0 +1,33 @@
+{
+  "name": "grpc-demo",
+  "version": "1.0.0",
+  "description": "Exemplo de gRPC com Node.js e TypeScript",
+  "main": "dist/server/server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "server": "ts-node src/server/server.ts",
+    "client": "ts-node src/client/client.ts",
+    "dev:server": "nodemon --watch 'src/server/**/*.ts' --exec 'ts-node' src/server/server.ts",
+    "dev:client": "nodemon --watch 'src/client/**/*.ts' --exec 'ts-node' src/client/client.ts"
+  },
+  "keywords": [
+    "grpc",
+    "nodejs",
+    "typescript"
+  ],
+  "author": "Rony Amorim",
+  "license": "ISC",
+  "packageManager": "pnpm@10.22.0",
+  "dependencies": {
+    "@grpc/grpc-js": "^1.14.2",
+    "@grpc/proto-loader": "^0.8.0",
+    "@grpc/reflection": "^1.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "nodemon": "^3.1.11",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
